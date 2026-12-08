@@ -14,7 +14,7 @@
     }
   ],
   "env": {
-    "SESSION_ID": {
+    "SESSION_ID": {tct_53fa5204de6b48d61072fc8b84d1d54e
       "description": "Your WhatsApp session ID(s). (REQUIRED). Use commas to separate multiple sessions (e.g., ID1,ID2)",
       "value": "",
       "required": true
